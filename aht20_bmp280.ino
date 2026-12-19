@@ -46,7 +46,7 @@ float pressure = bmp280.readPressure() / 100;
  Serial.print(pressure);
  Serial.println(" hPa");
 
- Serial.print("Humidity:    ");
+ Serial.print("Humidity:   ");
  Serial.print(humidity.relative_humidity);
  Serial.println(" % rH");
  
